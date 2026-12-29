@@ -1,0 +1,84 @@
+# Manna Coffee — AI-Native Autonomous Retail
+Commercial initiative; L0 impact hypotheses | Smart hardware and distributed retail infrastructure
+Version 0.5.0-rc2 | 29 December 2026 | English
+
+**Status: L0 research reference · Independent human review: PENDING · gate: unknown · NOT ADMITTED · initiator-linked.** Operating commercial initiative according to public company descriptions; impact unvalidated. This is a real-project description, not a synthetic example, registry record, funding request, verified impact claim or invitation to transact.
+
+**Review provenance:** Prepared for possible public reference release. Two AI review rounds informed earlier drafts; this exact revision has not undergone independent human review. This is an example of passport format and research framing, not an endorsed, validated or canonical exemplar.
+
+**Originator:** Serhii Cheromush. See the [portfolio disclosures and review boundary](README.md) and §8.
+
+## Stage 0 — Idea card
+1. Idea: Make reliable automated coffee retail and associated operational tools more accessible to independent entrepreneurs through a distributed AI-native, Platform-as-a-Service (PaaS) model.
+2. Intended beneficiaries: Independent operators and customers in locations with unmet needs; potential benefit through lower entry and operating barriers and improved service accessibility.
+3. Proposed attribution: Manna Coffee / Manna Smart Retail Inc., through a proposed representative whose authority must be verified. Separate commercial impact project and current named hardware-support provider of NARI.
+4. Next safe step: Specify a comparative assessment of kiosk economics, accessibility, lifecycle impacts and operator choice; invite expertise only after authorization.
+5. Unknowns: Incremental impact, which published terms apply to each operator, actual exit functionality, full costs, safety, permissions and distributional effects.
+
+## Stage 1 — Project passport
+### 1. Project, submitter and operator
+Manna Coffee develops automated coffee kiosks and a supporting operating platform. Its stated product direction combines distributed physical infrastructure with AI-assisted network learning, service and operational support. Independently owned operations could benefit from shared, appropriately permitted learnings from kiosk telemetry, operators and locations. The NARI relationship concerns the current provider-specific hardware track, not a certification or all of Manna's commercial activity. Product capabilities, rights and representative authority are not independently audited in this record.
+Manna Coffee publicly describes commercial kiosk operations and identifies itself as a NARI technology partner. It is the named supplier for NARI's currently limited hardware support track, not a prospective unrelated vendor. The current NARI offer applies to eligible provider packages, not every machine or operator. No sales, economic or causal performance claim is independently substantiated here.
+
+### 2. Model
+Commercial initiative with an L0 impact hypothesis; for-profit hardware and PaaS services. The proposed corporate operator is Manna Smart Retail Inc.; exact corporate attribution and authority remain to be confirmed. Profit, revenue and growth are not themselves proof of impact.
+### 3. Problem, groups and future
+Conventional retail can require significant capital, staffing and operations expertise. Automated services may offer another pathway, while creating risks for workers, neighboring businesses, customers and the environment. Target: more accessible, reliable enterprise and consumer service without loss of meaningful control. V2 opportunities primary; V1 welfare, V3 environment, V5 choice and V7 resilience assessed separately.
+### 4. Theory of change and additionality
+Appropriately placed equipment plus support → reliable retail service and manageable operations → viable enterprises and access where comparable service would otherwise be absent or poorer. Compare matched sites and operator cohorts; distinguish new demand from sales shifted from competitors. Include worker income and workload, equipment servicing, consumables, energy, waste, accessibility, outages and exit costs. Network learning must be compared with local optimization, not assumed beneficial.
+
+**Comparison protocol:** B0 (ordinary course): The service that would occur at the same site during the same period without a new kiosk (including no service only where documented); adjust for seasonal and demand changes. B1 (strong alternative): Best available comparable kiosk or café/service configuration; matched quality, demand and site conditions. For each claim, B1 is the primary comparator for additionality and B0 describes ordinary course; gates and descriptive measures are evaluated separately. Before observing outcomes, freeze the applicable comparator variant, population, time horizon, unit, source, exclusions and causal assumptions. No pooling across different baselines, groups or time horizons. Report uncertainty and harms separately.
+### 5. Claims and measurement (all L0)
+Long-term intervention hypotheses, not results of the next desk study. Each row uses the B0/B1 protocol in §4; the stated decision thresholds are proposed qualitative screening rules, not validated numerical targets. An independent reviewer and affected parties must freeze quantitative materiality/floors where relevant before an admitted study. Unknown baseline, target, sample and causal design remain explicit. No claim may be promoted based on this text.
+
+| Claim / value dimension | Affected group | Measure | Horizon | Candidate evidence | Proposed decision/falsifier |
+|---|---|---|---|---|---|
+| MANNA-01 / V2 | operators | 12-month full USD cost per attempted location; report survival/closures separately | 12 months | all attempted-site ledger, independently reconciled paid/operator labor and total costs | Better all-in cost and acceptance at matched service quality; excluding failures or no improvement invalidates claim. |
+| MANNA-02 / V2 | operators and their staff (report separately) | net manual minutes per 100 transactions, including review, travel, maintenance and exceptions | 90 days; 12 months | time/cost logs incl paid and unpaid owner labor separately, independently sampled tasks | Less total time at equivalent quality without shifting burden; otherwise refute. |
+| MANNA-03 / V1 | customers in underserved sites | additional successful service episodes per 100 documented unmet needs | 90 days; 12 months | predefined site-underservice rubric, site alternatives and independent survey if authorized | Net service access above strong alternative; no unmet demand or merely substituted sales refutes. |
+| MANNA-04 / V3 | environment | lifecycle CO2e per usable comparable serving | 12 months and equipment life model | independent lifecycle inventory; record energy, water, waste separately | No higher emissions than B1 for stated climate benefit; adverse effects cannot be traded against earnings. |
+| MANNA-05 / V5 | operators | pass/fail exit and data accessibility rubric | before deployment and 90 days | terms and permitted export/switching test | All approved exit and rights checks pass without unagreed costs; published restrictions raise material concerns (§8), and no pass is established. Otherwise stop. |
+| MANNA-06 / V2 | neighboring local businesses | share of sales displaced from existing comparable services; report deadweight separately | 90 days; 12 months | independent site/customer alternative study, no identity-level tracking | Report neighboring-business losses separately against independently agreed group floors; do not offset unacceptable losses with benefit elsewhere. Displacement is a diagnostic of MANNA-03, not an additional subtraction or result. |
+| MANNA-07 / V1 | affected operators and workers (separate cohorts) | net income change including loss-making and closed sites | 12 months | complete operator economics incl paid labor and loss/closure cases, independent worker records if permitted | No unremediated adverse effect above preregistered group floor; otherwise pause. |
+
+**HFF criteria mapping (selected from the 23; applicability hypothesis, not a compliance score):**
+- K03: counterevidence — Ordinary service performs as well or better.
+- K09: counterevidence — No maintained and accepted service.
+- K12: counterevidence — Barrier shifts to recurring fees or hidden labor.
+- K16: counterevidence — Displaced costs or risks are unagreed.
+- K18: counterevidence — Material labor or environmental harm unaddressed.
+- K19: counterevidence — Only sales or survivor sites reported.
+- K17: counterevidence — An interested person decides their own evaluation or selection; no independent appeal or exit.
+All other criteria remain unassessed; consult [HFF criteria](https://github.com/HarmoniousFutureFramework/open-mission-framework/blob/v2.0.0/docs/en/v2/criteria.md).
+Separately account for related-party contribution, external effects, all attempted cases, withdrawals, failures and missing observations; no cancellation of critical harm by benefits elsewhere. No outcome data collected under this package.
+### 6. Non-compensable admission gate
+Unknown. Before any pilot, verified owner/host permission, relevant equipment, food, workplace, accessibility and safety review, appropriate data authorization and environmental constraints; failure, unsafe conditions, uncontrolled collection or material harm triggers stop. Insurance/accountability and recovery/maintenance must be checked by responsible humans. Cannot compensate worker or consumer harm with operator profit.
+**Scope-specific gate:** Qualified food/equipment/site safety, accessibility and worker/environmental review; complete cohort and truthful cost/offer disclosure; independent reviewer and host/operator consent. Stop on unsafe equipment, misleading offer, critical harm or violation of site/worker rights.
+
+| Gate | State | Evidence / required role (unassigned) | Stop / expiry |
+|---|---|---|---|
+| Authority, rights, consent | Unknown | verified operator mandate, approved scope and rights; authorized representative plus independent reviewer | missing, revoked or changed scope/content; reapprove exact version |
+| Safety, privacy, distribution | Unknown | scope-specific checklist above; qualified independent safety/privacy and affected-group reviewer | critical harm, breach, withdrawal, unresolved unacceptable risk; stop and record |
+| Conflicts, resources, acceptance | Unknown | recusal record, full costs and named resource owner, independent acceptance and appeal | conflicted approval, missing capacity, exceeded cap; pause |
+| Time-bound human approval | Unknown | no gate receipt; require action, exact content/scope, named accountable human and expiration before any work | expiry or content change; preserve historical evaluation, no ongoing action |
+
+### 7. Next resource package
+Illustrative design-only package, 4–6 weeks: operational/field engineering 25–35 hours; evaluation and economics 25–40; independent quality/accessibility expert 20–25; total 70–100 person-hours. All uncommitted. Cash, materials, energy, equipment, installation, maintenance, downtime and financing costs unknown; price separately before action. Shared NARI assessment work counted once. No investment or supplier offer.
+**Proposed next marginal package:** One desk check: specify one attempted-site cohort and a complete full-cost/underservice template; decide whether an independent comparative evaluation is tractable. This is one option for the portfolio’s single 4–8 person-hour desktop screening budget, including review, with no allocation. No real users, funds, privileged systems, prototypes or deployments are proposed in this step. The larger envelope is a conditional later-study illustration, not a request or a return denominator. Compare no-build and strong lower-cost alternatives. The independent HFF pilot remains separate.
+### 8. Sustainability, economics, IP and conflicts
+Potential commercial model: sale or provision of equipment and recurring platform/service terms negotiated separately. Full incremental cost and benefit measured by group. Examine displacement and lock-in. NARI and Manna have disclosed founder-linked and founding-provider relationships; verify exact terms and recuse from selection of own product. Operator data and proprietary IP remain protected; any authorized evidence release requires owner rights and consent.
+**Common originator and recusal:** This is an initiator-linked proposal, not an independent external application. See the [portfolio relationship map](README.md). Material financial, institutional and governance interests must be disclosed to a non-conflicted human decision-maker; interested participants recuse from selection, review, allocation and appeals. No self-certification or automatic priority.
+**Project-specific interest disclosure:** Serhii Cheromush reports being a co-founder, President and CEO of Manna Smart Retail Inc. and a co-founder and board member of NARI; the founding-provider relationship is a material conflict for related procurement, evaluation and allocation. Exact mandates and economic interests require independent verification. Require independent verification, documented recusal, scope-specific approval and expiry before action.
+
+**Public terms, not an interpretation of enforceability:** [Manna Licensing Agreement v3.1](https://mannacoffee.com/licensingagreement) (page checked 29 December 2026, displayed date 08/06/2026) includes approved-supplier exclusivity (§7), post-termination rights to deactivate software/network/payment access (§24A), location-priority provisions subject to stated conditions (§30A), and confidentiality of financial operating data (§26). These present material exit and independent-evaluation questions; independent counsel should compare actual applicable agreements, quality/safety rationale, debranding, continued equipment usability, data export and reporting permission. No present exit-pass claim and no determination of legality or enforceability. Require documented permission for independent full-cost/loss evaluation and permitted truthful aggregate reporting before any real evaluation.
+
+### 9. Potential collaboration
+After scope approval: comparative TCO and business-model research, field engineering protocol, accessibility and quality evaluation, lifecycle analysis and independent operator feedback. Terms, acceptance, compensation and exit by separate agreement; no invitation to transact.
+Commercial/public claims and applicable business-opportunity or other legal obligations require qualified counsel review of the exact public text; no investment/earnings representations or product terms are authorized here.
+### 10. Evidence, sources and review
+Public product context: https://mannacoffee.com/ and https://nationalinitiative.ai/ . These sources describe their own products and initiative, not independent impact evidence. The [public Proof page](https://mannacoffee.com/proof) provides illustrative owner-operated economics excluding wages, so these are not complete labor-cost or impact evidence. Track sold, shipped, installed, live, paused and closed locations separately; its stated sales count is not the number of currently operating sites. Revisit after independent baseline design, operator verification and permission. Scope HFF review under [HFF v2.0.0](https://github.com/HarmoniousFutureFramework/open-mission-framework/releases/tag/v2.0.0).
+Public first-party context (NARI and Manna checked 29 December 2026; Co:llective previously reviewed; latest direct retrieval not reproduced; not independent outcome evidence): [NARI program](https://nationalinitiative.ai/grants.html), [NARI governance](https://nationalinitiative.ai/about), [Manna Coffee](https://mannacoffee.com/), [Co:llective](https://buildcollective.ai/).
+### 11. Attribution and revision
+Proposed submitting entity: Manna Coffee / Manna Smart Retail Inc., through a representative whose mandate must be confirmed. Originator: Serhii Cheromush; AI-assisted English editorial preparation. The version identifies the text, not an approved submission or an empirical evaluation. See the [text and rights scope](LICENSE-SCOPE.md). Corrections and human review findings must refer to the exact version and be recorded separately; publication of this L0 reference does not imply independent review, admission or operational approval.
+
+**Glossary:** L0 = unvalidated hypothesis; B0 = ordinary course; B1 = strong alternative; gate = scope-specific, noncompensable human admission decision; CROI = research proposal for comparing incremental outcomes and resource packages, not a universal rating. K = HFF criterion; V = value dimension. All publication, collaboration and study decisions remain distinct.
