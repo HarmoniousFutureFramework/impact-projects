@@ -1,0 +1,18 @@
+# Harmonious Future Framework — impact research references
+> Six initiator-linked project descriptions, passport edition v0.5.0-rc2 (29 December 2026). L0 impact hypotheses; independent human review pending; NOT ADMITTED; gate unknown. No intake, allocation, deployment or commercial endorsement. The HFF method is not dependent on these projects. No CROI ranking is assigned.
+
+## Current status and context
+- [Portfolio and relationship disclosures](https://github.com/HarmoniousFutureFramework/impact-projects/blob/main/README.md)
+- [Text rights and exclusions](https://github.com/HarmoniousFutureFramework/impact-projects/blob/main/LICENSE-SCOPE.md)
+- [Authoritative first-publication snapshot](https://github.com/HarmoniousFutureFramework/impact-projects/commit/a75fcc886ae3e288699745ce4cd9358d9e7b8122)
+- [HFF AI Discovery Guide](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/main/AI-DISCOVERY-GUIDE.md)
+- [HFF v2.0.0 method](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/v2.0.0/docs/en/v2/method.md)
+- [CROI v0.1.1-rc2 EN overview, L0 research proposal only](https://raw.githubusercontent.com/HarmoniousFutureFramework/open-mission-framework/f11858c5d9ce358bacd06337a4f3211951c0db36/docs/proposals/croi/CROI-Overview-EN.md)
+
+## Exact original passport text (raw Markdown; no change to passports)
+- [NARI](https://raw.githubusercontent.com/HarmoniousFutureFramework/impact-projects/a75fcc886ae3e288699745ce4cd9358d9e7b8122/01-nari.md)
+- [Manna Coffee](https://raw.githubusercontent.com/HarmoniousFutureFramework/impact-projects/a75fcc886ae3e288699745ce4cd9358d9e7b8122/02-manna-coffee.md)
+- [Co:llective](https://raw.githubusercontent.com/HarmoniousFutureFramework/impact-projects/a75fcc886ae3e288699745ce4cd9358d9e7b8122/03-collective.md)
+- [Homo Deus](https://raw.githubusercontent.com/HarmoniousFutureFramework/impact-projects/a75fcc886ae3e288699745ce4cd9358d9e7b8122/04-homo-deus.md)
+- [Celestia Airship Divine Expeditions](https://raw.githubusercontent.com/HarmoniousFutureFramework/impact-projects/a75fcc886ae3e288699745ce4cd9358d9e7b8122/05-celestia.md)
+- [Inspiration Media](https://raw.githubusercontent.com/HarmoniousFutureFramework/impact-projects/a75fcc886ae3e288699745ce4cd9358d9e7b8122/06-inspiration-media.md)
